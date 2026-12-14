@@ -1,12 +1,40 @@
 using RimWorld;
 using Verse;
-using Verse.AI;
 
 namespace WitcherBase
 {
     public class CompAbilityEffect_WitcherJumpSlash : CompAbilityEffect, ICompAbilityEffectOnJumpCompleted
     {
+        public const int MaxChainSlashes = 15;
+
         public new CompProperties_AbilityWitcherJumpSlash Props => (CompProperties_AbilityWitcherJumpSlash)props;
+
+        private int chainSlashes;
+
+        public void BeginCast()
+        {
+            chainSlashes = 0;
+        }
+
+        public override void CompTick()
+        {
+            base.CompTick();
+            EnsureVerbBound();
+        }
+
+        public override void OnGizmoUpdate()
+        {
+            EnsureVerbBound();
+            base.OnGizmoUpdate();
+        }
+
+        private void EnsureVerbBound()
+        {
+            if (parent?.verb is Verb_CastAbility cast && cast.ability == null)
+            {
+                cast.ability = parent;
+            }
+        }
 
         public void OnJumpCompleted(IntVec3 origin, LocalTargetInfo target)
         {
@@ -16,6 +44,8 @@ namespace WitcherBase
             {
                 return;
             }
+
+            chainSlashes++;
 
             Pawn primary = target.Pawn;
             bool killedPrimary = false;
@@ -28,7 +58,7 @@ namespace WitcherBase
                 }
             }
 
-            if (!killedPrimary || caster.Dead || caster.Downed || !caster.Spawned || caster.Map == null)
+            if (!killedPrimary || chainSlashes >= MaxChainSlashes || caster.Dead || caster.Downed || !caster.Spawned || caster.Map == null)
             {
                 return;
             }
@@ -57,7 +87,7 @@ namespace WitcherBase
                 return false;
             }
 
-            return parent.pawn.CanReach(target.Pawn, PathEndMode.Touch, Danger.Deadly);
+            return true;
         }
 
         public override bool AICanTargetNow(LocalTargetInfo target)

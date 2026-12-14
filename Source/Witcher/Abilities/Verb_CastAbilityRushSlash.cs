@@ -61,6 +61,14 @@ namespace WitcherBase
                 return false;
             }
 
+            for (int i = 0; i < ability.EffectComps.Count; i++)
+            {
+                if (ability.EffectComps[i] is CompAbilityEffect_WitcherJumpSlash slash)
+                {
+                    slash.BeginCast();
+                }
+            }
+
             return WitcherRushUtility.TryRush(casterPawn, victim, ability, verbProps, JumpFlyerDef, ReloadableCompSource);
         }
     }
