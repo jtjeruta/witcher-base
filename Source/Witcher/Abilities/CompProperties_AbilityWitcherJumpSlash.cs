@@ -5,7 +5,7 @@ namespace WitcherBase
 {
     public class CompProperties_AbilityWitcherJumpSlash : CompProperties_AbilityEffect
     {
-        public float damageAmount = 20f;
+        public float damageAmount = 15f;
         public float armorPenetration = 0.25f;
         public float slashRadius = 1.5f;
         public int stunTicks = 60;

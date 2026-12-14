@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>Witcher_RushFlyer</defName>
+    <thingClass>WitcherBase.PawnFlyer_Rush</thingClass>
+    <label>rushing</label>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <pawnFlyer>
+      <flightDurationMin>0.15</flightDurationMin>
+      <flightSpeed>28</flightSpeed>
+      <heightFactor>0</heightFactor>
+      <workerClass>WitcherBase.PawnFlyerWorker_Rush</workerClass>
+      <progressCurve>
+        <points>
+          <li>(0, 0)</li>
+          <li>(0.5, 0.25)</li>
+          <li>(0.8, 0.6)</li>
+          <li>(1, 1)</li>
+        </points>
+      </progressCurve>
+    </pawnFlyer>
+  </ThingDef>
+
+</Defs>

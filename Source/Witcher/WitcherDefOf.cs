@@ -24,6 +24,9 @@ namespace WitcherBase
         // Custom genes.
         public static GeneDef Witcher_ContractGene;
 
+        // Ground rush used by the slash chain.
+        public static ThingDef Witcher_RushFlyer;
+
         // Research and quest defs.
         public static ResearchProjectDef Witcher_Traditions;
         public static ResearchProjectDef Witcher_TrialOfGrasses;

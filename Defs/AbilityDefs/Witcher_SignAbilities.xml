@@ -119,11 +119,11 @@
     </verbProperties>
   </AbilityDef>
 
-  <!-- Jump slash: leap onto a foe and cut on landing (Dreams+) -->
+  <!-- Rush slash: dash to a foe and cut on arrival, chaining on a kill (Dreams+) -->
   <AbilityDef>
     <defName>Witcher_JumpSlash</defName>
-    <label>jump slash</label>
-    <description>Leap onto a nearby foe and slash as you land, cutting every enemy in the landing area.</description>
+    <label>rush slash</label>
+    <description>Rush to a nearby foe and slash on arrival, cutting every enemy around you. If that foe dies from the slash, rush to the nearest enemy still in range and slash again.</description>
     <iconPath>UI/Abilities/Longjump</iconPath>
     <category>WitcherSigns</category>
     <displayOrder>103</displayOrder>
@@ -134,8 +134,8 @@
     <disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
     <jobDef>CastJump</jobDef>
     <verbProperties>
-      <verbClass>Verb_CastAbilityJump</verbClass>
-      <label>jump slash</label>
+      <verbClass>WitcherBase.Verb_CastAbilityRushSlash</verbClass>
+      <label>rush slash</label>
       <warmupTime>0</warmupTime>
       <range>8.9</range>
       <requireLineOfSight>true</requireLineOfSight>
