@@ -1,3 +1,4 @@
+using RimWorld;
 using Verse;
 
 namespace WitcherBase
@@ -6,6 +7,10 @@ namespace WitcherBase
     {
         public Mod_WitcherBase(ModContentPack content) : base(content)
         {
+            if (ModsConfig.IsActive("brrainz.harmony") && ModsConfig.IsActive("TSA.WorldDominationExperimental"))
+            {
+                WorldDominationCompat.Apply();
+            }
         }
     }
 }

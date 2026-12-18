@@ -31,5 +31,7 @@ Requires Biotech.</description>
   <loadAfter>
     <li>Ludeon.RimWorld</li>
     <li>Ludeon.RimWorld.Biotech</li>
+    <li>brrainz.harmony</li>
+    <li>TSA.WorldDominationExperimental</li>
   </loadAfter>
 </ModMetaData>
