@@ -5,7 +5,7 @@ namespace WitcherBase
 {
     public class CompAbilityEffect_WitcherJumpSlash : CompAbilityEffect, ICompAbilityEffectOnJumpCompleted
     {
-        public const int MaxChainSlashes = 15;
+        public const int MaxChainSlashes = 100;
 
         public new CompProperties_AbilityWitcherJumpSlash Props => (CompProperties_AbilityWitcherJumpSlash)props;
 
