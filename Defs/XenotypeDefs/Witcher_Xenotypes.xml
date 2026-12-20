@@ -64,6 +64,9 @@
       <li>Witcher_Acrobatics</li>
       <li>Witcher_Igni</li>
       <li>Witcher_Quen</li>
+      <li>Witcher_HardyRest</li>
+      <li>Witcher_DulledBonds</li>
+      <li>MinTemp_SmallDecrease</li>
       <li>Witcher_Metabolism_II</li>
     </genes>
   </XenotypeDef>
@@ -106,6 +109,9 @@
       <li>Witcher_Quen</li>
       <li>Witcher_Axii</li>
       <li>Witcher_Yrden</li>
+      <li>Witcher_HardyRest</li>
+      <li>Witcher_DulledBonds</li>
+      <li>MinTemp_SmallDecrease</li>
       <li>Witcher_Metabolism_III</li>
     </genes>
   </XenotypeDef>
@@ -151,6 +157,9 @@
       <li>Witcher_Quen</li>
       <li>Witcher_Axii</li>
       <li>Witcher_Yrden</li>
+      <li>Witcher_HardyRest</li>
+      <li>Witcher_DulledBonds</li>
+      <li>MinTemp_LargeDecrease</li>
       <li>Witcher_Metabolism_IV</li>
     </genes>
   </XenotypeDef>

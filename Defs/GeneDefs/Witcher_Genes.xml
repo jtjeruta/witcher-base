@@ -106,6 +106,34 @@
     <biostatCpx>0</biostatCpx>
   </GeneDef>
 
+  <GeneDef>
+    <defName>Witcher_HardyRest</defName>
+    <label>witcher hardy rest</label>
+    <labelShortAdj>hardy</labelShortAdj>
+    <description>Witcher mutagens dull the need for soft furniture. Carriers never become uncomfortable from rough rest, though a proper bed can still make them comfortable.</description>
+    <iconPath>UI/Icons/Genes/Gene_DeadCalm</iconPath>
+    <geneClass>WitcherBase.Gene_WitcherHardyRest</geneClass>
+    <displayCategory>Miscellaneous</displayCategory>
+    <displayOrderInCategory>5</displayOrderInCategory>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>Witcher_DulledBonds</defName>
+    <label>witcher dulled bonds</label>
+    <labelShortAdj>distant</labelShortAdj>
+    <description>Witcher mutagens blunt the need for company. Carriers still enjoy intimacy, but loneliness builds half as quickly.</description>
+    <iconPath>UI/Icons/Genes/Gene_DeadCalm</iconPath>
+    <displayCategory>Miscellaneous</displayCategory>
+    <displayOrderInCategory>6</displayOrderInCategory>
+    <statFactors>
+      <SEX_IntimacyNeedRate MayRequire="lovelydovey.sex.witheuterpe">0.5</SEX_IntimacyNeedRate>
+    </statFactors>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>0</biostatMet>
+  </GeneDef>
+
   <!--
     Stage offsets that cancel the witcher xenotype's metabolic efficiency.
     Each tier matches one xenotype total. Shared exclusion tag so only one
@@ -139,7 +167,7 @@
       <li>WitcherMetabolism</li>
     </exclusionTags>
     <biostatCpx>0</biostatCpx>
-    <biostatMet>13</biostatMet>
+    <biostatMet>14</biostatMet>
   </GeneDef>
 
   <GeneDef>
@@ -154,7 +182,7 @@
       <li>WitcherMetabolism</li>
     </exclusionTags>
     <biostatCpx>0</biostatCpx>
-    <biostatMet>20</biostatMet>
+    <biostatMet>21</biostatMet>
   </GeneDef>
 
   <GeneDef>
@@ -169,7 +197,7 @@
       <li>WitcherMetabolism</li>
     </exclusionTags>
     <biostatCpx>0</biostatCpx>
-    <biostatMet>24</biostatMet>
+    <biostatMet>26</biostatMet>
   </GeneDef>
 
 </Defs>
