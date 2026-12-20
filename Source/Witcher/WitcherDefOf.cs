@@ -23,6 +23,10 @@ namespace WitcherBase
 
         // Custom genes.
         public static GeneDef Witcher_ContractGene;
+        public static GeneDef Witcher_Metabolism_I;
+        public static GeneDef Witcher_Metabolism_II;
+        public static GeneDef Witcher_Metabolism_III;
+        public static GeneDef Witcher_Metabolism_IV;
 
         // Ground rush used by the slash chain.
         public static ThingDef Witcher_RushFlyer;

@@ -106,4 +106,70 @@
     <biostatCpx>0</biostatCpx>
   </GeneDef>
 
+  <!--
+    Stage offsets that cancel the witcher xenotype's metabolic efficiency.
+    Each tier matches one xenotype total. Shared exclusion tag so only one
+    offset can be active. Complexity is left unchanged.
+  -->
+
+  <GeneDef>
+    <defName>Witcher_Metabolism_I</defName>
+    <label>witcher metabolism I</label>
+    <labelShortAdj>steady-appetite</labelShortAdj>
+    <description>The first witcher mutagens are balanced so their metabolic cost cancels out. A witcher initiate's xenotype reads as metabolic efficiency 0, with a normal hunger rate.</description>
+    <iconPath>UI/Icons/Genes/Gene_ArchiteMetabolism</iconPath>
+    <displayCategory>Miscellaneous</displayCategory>
+    <displayOrderInCategory>1</displayOrderInCategory>
+    <exclusionTags>
+      <li>WitcherMetabolism</li>
+    </exclusionTags>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>12</biostatMet>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>Witcher_Metabolism_II</defName>
+    <label>witcher metabolism II</label>
+    <labelShortAdj>steady-appetite</labelShortAdj>
+    <description>A trained witcher's mutagens are balanced so their metabolic cost cancels out. A witcher's xenotype reads as metabolic efficiency 0, with a normal hunger rate.</description>
+    <iconPath>UI/Icons/Genes/Gene_ArchiteMetabolism</iconPath>
+    <displayCategory>Miscellaneous</displayCategory>
+    <displayOrderInCategory>2</displayOrderInCategory>
+    <exclusionTags>
+      <li>WitcherMetabolism</li>
+    </exclusionTags>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>13</biostatMet>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>Witcher_Metabolism_III</defName>
+    <label>witcher metabolism III</label>
+    <labelShortAdj>steady-appetite</labelShortAdj>
+    <description>A master witcher's mutagens are balanced so their metabolic cost cancels out. A master witcher's xenotype reads as metabolic efficiency 0, with a normal hunger rate.</description>
+    <iconPath>UI/Icons/Genes/Gene_ArchiteMetabolism</iconPath>
+    <displayCategory>Miscellaneous</displayCategory>
+    <displayOrderInCategory>3</displayOrderInCategory>
+    <exclusionTags>
+      <li>WitcherMetabolism</li>
+    </exclusionTags>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>20</biostatMet>
+  </GeneDef>
+
+  <GeneDef>
+    <defName>Witcher_Metabolism_IV</defName>
+    <label>witcher metabolism IV</label>
+    <labelShortAdj>steady-appetite</labelShortAdj>
+    <description>A mutated witcher's mutagens are balanced so their metabolic cost cancels out. A mutated witcher's xenotype reads as metabolic efficiency 0, with a normal hunger rate.</description>
+    <iconPath>UI/Icons/Genes/Gene_ArchiteMetabolism</iconPath>
+    <displayCategory>Miscellaneous</displayCategory>
+    <displayOrderInCategory>4</displayOrderInCategory>
+    <exclusionTags>
+      <li>WitcherMetabolism</li>
+    </exclusionTags>
+    <biostatCpx>0</biostatCpx>
+    <biostatMet>24</biostatMet>
+  </GeneDef>
+
 </Defs>
